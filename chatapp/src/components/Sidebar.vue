@@ -192,7 +192,6 @@ const onExit = () => {
         </div>
       </div>
 
-
       <div v-if="isEditing" class="room-item team-level">
         <input
           v-model="newRoom"
